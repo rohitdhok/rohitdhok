@@ -1,46 +1,28 @@
-# Hey, I'm Rohit 👋
-🌐 Portfolio: [rohitdhok.vercel.app](https://rohitdhok.vercel.app)
+# Hey, I'm Rohit 👋🏻
 
-Aspiring Full-Stack Developer and Cybersecurity Enthusiast.
+Backend developer building with Express.js and PostgreSQL. Currently learning TypeScript.
 
-Currently building projects, learning in public, and exploring web security.
+[Portfolio](https://rohitdhok.vercel.app/)
 
----
+## Stack
 
-## 🚀 Tech Stack
+**Backend:** Node.js, Express.js, PostgreSQL
+**Learning:** TypeScript
+**Frontend:** HTML, CSS, JavaScript, React
+**Tools:** Git, GitHub, VS Code
 
-### Frontend
-HTML5, CSS3, JavaScript, React
+## Projects
 
-### Backend
-Node.js, PostgreSQL (currently learning)
+- [readme-ai-doctor](https://readme-ai-doctor-srqs.vercel.app/): scores GitHub READMEs and suggests improvements
+- [github-finder](https://github-finder-six-green.vercel.app/): search GitHub profiles and view stats and repos
+- [AirClip](https://cloudclipboard-pi.vercel.app/): Share text across devices instantly using a simple generated code.
 
-### Tools
-Git, GitHub, VS Code
+## Currently
 
-### Security
-Kali Linux, Burp Suite, Nmap
+- Learning Typescript through projects
+- Building backend-heavy projects
 
----
+## Contact
 
-## 🔗 Featured Projects
-
-- [readme-ai-doctor](https://readme-ai-doctor-srqs.vercel.app/) — Scores GitHub READMEs and suggests AI-powered improvements
-- [github-finder](https://github-finder-six-green.vercel.app/) — Search GitHub profiles and view stats, repos, and details
-
----
-
-## 📚 Currently Learning
-
-- PostgreSQL
-- Backend development with Node.js
-- Web application security
-- Penetration testing fundamentals
-
----
-
-## 🎯 Goals
-
-- Build real-world full-stack projects
-- Improve cybersecurity skills
-- Contribute to open-source projects
+- Discord: rohitdhok
+- LinkedIn : [rohitdhok](https://linkedin.com/in/rohitdhok)
