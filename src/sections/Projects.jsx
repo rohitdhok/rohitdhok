@@ -26,6 +26,14 @@ function Projects() {
       tech_tags: ["React", "JavaScript", "Gemini API"],
       github: "https://github.com/rohitdhok/resume-builder-ai",
       live: "https://resumo-liard.vercel.app/"
+    },
+    {
+      project_number: "04",
+      project_title: "AirClip",
+      project_desc: "A lightweight, cloud-based text-sharing application that allows users to transfer text between devices using a short, unique access code.",
+      tech_tags: ["React", "express", "Firebase"],
+      github: "https://github.com/rohitdhok/airclip",
+      live: "https://cloudclipboard-pi.vercel.app"
     }
   ]
   return (
