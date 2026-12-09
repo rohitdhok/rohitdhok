@@ -5,12 +5,12 @@ function Hero() {
     <section id="hero" className='hero'>
       <div className="hero-content">
         <h1 className="hero-title">
-          <span>Frontend Developer</span> <br />
-          <span>Learning the stack.</span>
+          <span>Backend Developer</span> <br />
+          <span>Building the logic behind the screen.</span>
         </h1>
 
         <p className="hero-bio">
-          I build clean, fast web experiences. Currently learning the PERN stack.
+          I design and build APIs and server-side applications with Express.
         </p>
         <p className="hero-name">- Rohit Dhok</p> 
       </div>
